@@ -1,5 +1,5 @@
-## Hi there 👋
-
+Seja bem-vindo a Gether Move!
+Mais que treino, um movimento de bem-estar coletivo.
 <!--
 **gethermove/gethermove** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
